@@ -1,3 +1,5 @@
+> **Moved:** merged into [lexifina/united-states-utah-law](https://github.com/lexifina/united-states-utah-law) as one dated history (same paths). This repository is archived.
+
 Part of [lexifina/global-law](https://github.com/lexifina/global-law).
 
 # united-states-utah-session-laws-law
